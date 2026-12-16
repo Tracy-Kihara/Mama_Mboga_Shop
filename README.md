@@ -6,8 +6,8 @@ A beginner-friendly Python assignment covering arithmetic operations, string man
 
 | File | Description |
 | --- | --- |
-| `shop.ipynb` | A Mama Mboga shop exercise that stores item prices, welcomes customers, takes an order, and calculates the total cost. |
-| `practice.ipynb` | arithmetic, string-method, operator precedence and M-Pesa message reading exercises |
+| `shop.ipynb` | A Mama Mboga shop exercise that stores item prices, welcomes customers, takes an order and calculates the total cost. |
+| `practice.ipynb` | Arithmetic, string-method, operator precedence and M-Pesa message reading exercises |
 
 ## What This Assignment Covers
 
