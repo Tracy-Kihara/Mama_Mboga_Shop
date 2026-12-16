@@ -32,7 +32,7 @@ A beginner-friendly Python assignment covering arithmetic operations, string man
 ### Prerequisites
 
 - Python 3
-- Jupyter Notebook, JupyterLab, or VS Code with the Jupyter extension
+- Jupyter Notebook, JupyterLab or VS Code with the Jupyter extension
 
 ### Run the Notebooks
 
@@ -41,4 +41,4 @@ A beginner-friendly Python assignment covering arithmetic operations, string man
 3. Open `shop.ipynb` or `practice.ipynb`.
 4. Run each code cell from top to bottom.
 
-For the shop notebook, enter values when prompted. Item names should match the dictionary keys, such as `tomatoes`, `lemon`, `onions`, `carrots`, or `spinach`.
+For the shop notebook, enter values when prompted. Item names should match the dictionary keys such as `tomatoes`, `lemon`, `onions`, `carrots` or `spinach`.
